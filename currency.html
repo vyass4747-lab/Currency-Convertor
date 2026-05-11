@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="currency.css">
+</head>
+<body>
+    <div class="container">
+           <div class="logo"> $ </div>
+           <h1 class="head" >currency converter !</h1>
+           <h3 class="head3">convert indian currency in many other currency instantly</h3>
+           <div class="div1">
+            <p style>from</p>
+            <input id="input" oninput="callfunction()" type="number" placeholder="enter indian rupees :">
+            <p style=>indian rupees</p>
+           </div>
+           <div class="div2">
+            <p>to</p>
+            <div class="choice">
+            <input id="ans" type="number" disabled>
+            <select  id="currency" onchange="callfunction()">
+                <option value="">select currency</option>
+                <option value="usd">us dollar</option>
+                <option value="aed" >dubai dihram</option>
+                <option value="yen">japaneese yan</option>
+                <option value="aud">australlian dollar</option>
+            </select>
+
+            </div>
+            <p >different currencies</p>
+           </div>
+    </div>
+<script src="currency.js"></script>
+</body>
+</html>
